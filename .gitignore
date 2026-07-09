@@ -1,0 +1,15 @@
+# VS Code / Live Server
+.vscode/
+settings.json
+
+# OS-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor-Backups
+*~
+*.swp
+
+# Logs
+*.log

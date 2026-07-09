@@ -1,0 +1,129 @@
+body{
+    background: #fef8f6;
+}
+
+.navbar{
+    background-color: #fcaea9;
+    height: 100px;
+    opacity: 0.7;
+}
+
+.name{
+    font-family: 'Ibarra Real Nova', serif;
+    font-size: 38px;
+    letter-spacing: 0.2rem;
+}
+
+.nav-link{
+    font-size: 20px;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    letter-spacing: 1em;
+    font-family: 'Ibarra Real Nova', serif;
+    font-style: italic;
+    color: white;
+    line-height: 2em;
+    word-break: break-word;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+    hyphens: auto; 
+    text-shadow:
+    0 1px 2px rgb(0 0 0 / 40%),
+    0 0 4px rgb(0 0 0 / 20%),
+    0 2.8px 2.2px rgb(0 0 0 / 20%),
+    0 2.8px 22px rgb(0 0 0 / 40%);
+}
+
+#myVideo{
+    position: fixed;
+    top: 0;
+    right: 0;
+    min-width: 100%;
+    min-height: 10%;
+    z-index: -10;
+}
+
+/* Schneeflocken */
+#snowflakeContainer {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+
+.snowflake {
+    padding-left: 15px;
+    font-family: Cambria, Georgia, serif;
+    font-size: 14px;
+    line-height: 24px;
+    position: fixed;
+    color: #FFFFFF;
+    user-select: none;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+.snowflake:hover {
+    cursor: default;
+}
+
+/* smartphones */
+@media all and (max-width: 900px) {
+    #myVideo{
+        min-width: 300%;
+    }
+
+    h1{
+        text-align: center;
+    }
+}
+
+@media all and (max-width: 500px) {
+    .navbar{
+        width: 500px;
+    }
+
+    .name{
+        font-size: 20px;
+    }
+
+    .nav-link{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #myVideo{
+        min-width: 400%;
+    }
+}
+
+@media all and (max-width: 350px) {
+    .navbar{
+        width: 390px;
+    }
+
+    .name{
+        font-size: 25px;
+    }
+
+    .nav-link{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #myVideo{
+        min-width: 400%;
+    }
+}

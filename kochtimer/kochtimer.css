@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    }
+    
+    body {
+        background-color: #fef8f6;
+        font-family: 'Ibarra Real Nova', serif;
+        background-image: url(timer.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        height: 100vh;
+        text-align: center;
+    }
+    
+    #head {
+        display: flex;
+        justify-content: center;
+        background-color: rgb(252,174,169,0.7);
+        padding: 20px 0;
+    }
+    
+    h1 {
+        font-size: 40px;
+        color: #ffffff;
+        letter-spacing: 3px;
+    }
+    
+    #container {
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 70px;
+        flex-wrap: wrap;
+    }
+    
+    #module_inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        margin: 30px;
+    }
+    
+    label {
+        color: #fff;
+        font-size: 30px;
+        background-color: rgb(185,112,73,0.7);
+        padding: 5px;
+    }
+    
+    input {
+        width: 150px;
+        font-size: 25px;
+        margin-top: 10px;
+        padding: 7px 3px;
+        border: none;
+        font-family: 'Ibarra Real Nova', serif;
+        background: rgb(255,229,213,0.8);
+    }
+    
+    #module_start {
+        display: flex;
+        justify-content: center;
+        margin-top: 70px;
+    }
+    
+    #btn {
+        font-size: 25px;
+        font-family: 'Ibarra Real Nova', serif;
+        color: #fff;
+        border: none;
+        background-color: rgb(252,174,169,0.8);
+        letter-spacing: 3px;
+        padding: 10px;
+        transition: 1s;
+        cursor: pointer;
+        width: 10%;
+        margin-top: 20px;
+    }
+    
+    #btn:hover{
+        border:none;
+        color: #fff;
+        transform: scale(1.1);
+    }
+    
+    #container_countdown {
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    
+    #countDown {
+        color: #fff;
+        font-size: 40px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        background-color: rgb(185,112,73,0.6);
+        padding: 20px 30px;
+        display: none;
+    }
+    
+    #containerButton {
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+    
+    }
+    
+    .btnStyle {
+        font-family: 'Ibarra Real Nova', serif;
+        color: #fff;
+        border: none;
+        font-size: 20px;
+        font-weight: 100;
+        letter-spacing: 1px;
+        background-color: rgb(252,174,169,0.8);
+        padding: 10px 10px;
+        transition: 1s;
+        margin-bottom: 10px;
+        cursor: pointer;
+    }
+    
+    .btnStyle:hover{
+        border:none;
+        color: #fff;
+        transform: scale(1.1);
+        box-shadow: 0 0 25px  #b97049,
+                    0 0 200px  #b97049;
+    }
+
+    .home{
+        display: flex;
+        justify-content: center;
+    }
+
+    #home {
+        font-size: 15px;
+        color: white;
+    }
+
+    #home:hover{
+        transform: scale(1.2);
+    }
+
+    #particles-js {
+        z-index: -1;
+        position: absolute;
+        width: 100%;
+    }
+
+/* smartphones */
+@media all and (max-width: 500px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    #container {
+        margin-top: 30px;
+    }
+
+    label {
+        font-size: 25px;
+    }
+
+    input {
+        width: 120px;
+        font-size: 20px;
+        padding: 7px 3px;
+    }
+
+    #btn{
+        width: 25%;
+        font-size: 15px;
+        margin-top: -30px;
+    }
+
+    #module_inner {
+        margin: 20px;
+    }
+
+    #countDown {
+        font-size: 20px;
+        padding: 20px 20px;
+    }
+
+    .btnStyle {
+        font-size: 15px; 
+    }
+}
+
+
+@media all and (max-width: 350px) {
+    body {
+        height: 140vh;
+    }
+}
+
+@media all and (max-width: 900px) {
+    #btn{
+        width: 30%;
+        font-size: 20px;
+    }
+}
