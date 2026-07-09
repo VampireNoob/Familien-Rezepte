@@ -1,46 +1,46 @@
-# 🍽️ Familien-Rezepte
+# 🍽️ Family Recipes
 
-Eine kleine Rezepte-Sammlung für die ganze Familie – von herzhaften Hauptgerichten über süßes Gebäck bis zu erfrischenden Smoothies, inklusive eingebautem Koch-Timer.
+A small recipe collection for the whole family – from hearty main courses to sweet baking ideas and refreshing smoothies, including a built-in cooking timer.
 
-## Live-Demo
+## Live Demo
 
-🔗 [Hier ansehen](https://vampirenoob.github.io/Familien-Rezepte/)
+🔗 [View live](https://vampirenoob.github.io/Familien-Rezepte/)
 
-![Familien-Rezepte Screenshot](image.png)
+![Family Recipes Screenshot](image.png)
 
 ## Features
 
-- 🍲 **Hauptgerichte** – Rezepte für Fleischesser, Vegetarier und Veganer
-- 🍰 **Backen** – Süße Rezeptideen zum Nachbacken
-- 🥤 **Smoothies** – Erfrischende Rezepte mit Früchten und Gemüse
-- ⏱️ **Koch-Timer** – Countdown-Timer mit Sound-Alarm für die Küche
-- 🔍 Live-Suche nach Zutaten und Rezeptnamen auf jeder Unterseite
-- 📱 Responsives Design für Smartphones, Tablets und Desktop
+- 🍲 **Main Courses** – Recipes for meat-eaters, vegetarians, and vegans
+- 🍰 **Baking** – Sweet recipe ideas to bake at home
+- 🥤 **Smoothies** – Refreshing recipes with fruits and vegetables
+- ⏱️ **Cooking Timer** – Countdown timer with sound alarm for the kitchen
+- 🔍 Live search for ingredients and recipe names on every page
+- 📱 Responsive design for smartphones, tablets, and desktop
 
-## Verwendete Technologien
+## Tech Stack
 
 - HTML5 / CSS3
 - Vanilla JavaScript
 - [Bootstrap 5](https://getbootstrap.com/) – Navigation
-- [GSAP](https://gsap.com/) – Animationen
-- [particles.js](https://vincentgarreau.com/particles.js/) – Partikeleffekte (Koch-Timer)
+- [GSAP](https://gsap.com/) – Animations
+- [particles.js](https://vincentgarreau.com/particles.js/) – Particle effects (cooking timer)
 - Google Fonts (Ibarra Real Nova)
 
-## Projektstruktur
+## Project Structure
 
 ```
-├── index.html          # Startseite / Hub
+├── index.html            # Homepage / hub
 ├── style.css
 ├── script.js
-├── bake/                # Backen
-├── diner/               # Hauptgerichte
+├── bake/                 # Baking
+├── diner/                # Main courses
 ├── smoothie/             # Smoothies
-└── kochtimer/            # Koch-Timer
+└── kochtimer/            # Cooking timer
 ```
 
-## Bildquellen
+## Image Sources
 
-Alle Bilder stammen aus offenen Informationsquellen (u. a. einfachbacken.de, pinterest.de, lecker.de, brigitte.de) und werden ausschließlich zu Informationszwecken präsentiert.
+All images were sourced from open resources (including einfachbacken.de, pinterest.de, lecker.de, brigitte.de) and are presented here for informational purposes only.
 
 ## Contact
 
