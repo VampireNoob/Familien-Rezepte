@@ -4,7 +4,7 @@ Eine kleine Rezepte-Sammlung für die ganze Familie – von herzhaften Hauptgeri
 
 ## Live-Demo
 
-🔗 [Hier ansehen](https://vampirenoob.github.io/familien-rezepte/)
+🔗 [Hier ansehen](https://vampirenoob.github.io/Familien-Rezepte/)
 
 ![Familien-Rezepte Screenshot](image.png)
 
